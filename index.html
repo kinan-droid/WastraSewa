@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Batik Nusantara - Temukan batik, busana tradisional, dan kerajinan Nusantara.">
+  <title>WastraSewa | Beranda</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="#" aria-label="Batik Nusantara beranda">
+        <span class="brand-mark">✿</span>
+        <span><strong>WastraSewa</strong><small>WARISAN BUDAYA INDONESIA</small></span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">☰</button>
+      <nav class="main-nav" id="mainNav">
+        <a class="nav-link active" href="#beranda">Beranda</a>
+        <a class="nav-link" href="#kategori">Product</a>
+        <a class="nav-link" href="#populer">Product</a>
+        <a class="nav-link" href="#toko">Product</a>
+      </nav>
+
+      <label class="search-box">
+        <input id="searchInput" type="search" placeholder="Cari produk..." aria-label="Cari produk">
+        <button id="searchButton" aria-label="Cari">⌕</button>
+      </label>
+      <button class="icon-button notification" id="notificationButton" aria-label="Notifikasi">♧</button>
+      <button class="login-button" id="loginButton"
+    ="window.location.href='auth.html'">
+    Login / Daftar
+      </button>
+    </div>
+  </header>
+
+  <main id="beranda">
+    <section class="hero" aria-label="Koleksi Batik Nusantara">
+      <div class="hero-copy">
+        <span class="eyebrow">KEINDAHAN WARISAN INDONESIA</span>
+        <h1>Pesona Batik<br>Nusantara</h1>
+        <p>Temukan keanggunan budaya dalam setiap motif.</p>
+        <a href="#populer" class="hero-cta">Jelajahi Koleksi <span>→</span></a>
+      </div>
+      <div class="hero-image"></div>
+      <span class="hero-ornament ornament-left">❧</span>
+      <span class="hero-ornament ornament-right">❧</span>
+    </section>
+
+    <section class="content-section category-section" id="kategori">
+      <div class="section-heading">
+        <h2>Kategori</h2>
+        <button class="text-link" data-view="kategori">Lihat Semua <span>›</span></button>
+      </div>
+      <div class="category-grid">
+        <button class="category-card selected" data-category="Semua">
+          <span class="category-picture"><img src="https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=500&q=85" alt="Baju tradisional"></span>
+          <span>Baju Tradisional</span>
+        </button>
+        <button class="category-card" data-category="Batik">
+          <span class="category-picture"><img src="https://images.unsplash.com/photo-1583391733956-6c78276477e3?auto=format&fit=crop&w=500&q=85" alt="Kain batik"></span>
+          <span>Batik</span>
+        </button>
+        <button class="category-card" data-category="Kostum Karnaval">
+          <span class="category-picture empty-costume">✧</span>
+          <span>Kostum Karnaval</span>
+        </button>
+        <button class="category-card" data-category="Sepatu">
+          <span class="category-picture"><img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=500&q=85" alt="Sepatu"></span>
+          <span>Sepatu</span>
+        </button>
+        <button class="category-card" data-category="Aksesoris">
+          <span class="category-picture"><img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=500&q=85" alt="Aksesori"></span>
+          <span>Aksesoris</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="content-section" id="populer">
+      <div class="section-heading">
+        <div>
+          <h2>Produk Populer</h2>
+          <p class="section-subtitle" id="resultLabel">Pilihan favorit untuk melengkapi gayamu</p>
+        </div>
+        <button class="text-link" data-view="produk">Lihat Semua <span>›</span></button>
+      </div>
+      <div class="product-grid" id="productGrid">
+        <article class="product-card" data-category="Baju Tradisional">
+          <div class="product-image"><img src="https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=700&q=85" alt="Kebaya Encim"><button class="favorite" aria-label="Simpan ke favorit">♡</button><span class="product-tag">Terlaris</span></div>
+          <div class="product-info"><h3>Kebaya Encim</h3><p>Rp100.000/<small>hari</small></p><div class="rating">★★★★★ <span>(24)</span></div></div>
+        </article>
+        <article class="product-card" data-category="Batik">
+          <div class="product-image"><img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=700&q=85" alt="Baju Adat Bodo"><button class="favorite" aria-label="Simpan ke favorit">♡</button></div>
+          <div class="product-info"><h3>Baju Adat Bodo</h3><p>Rp100.000/<small>hari</small></p><div class="rating">★★★★★ <span>(18)</span></div></div>
+        </article>
+        <article class="product-card" data-category="Baju Tradisional">
+          <div class="product-image"><img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=700&q=85" alt="Kebaya Encim"><button class="favorite" aria-label="Simpan ke favorit">♡</button></div>
+          <div class="product-info"><h3>Kebaya Encim</h3><p>Rp100.000/<small>hari</small></p><div class="rating">★★★★★ <span>(31)</span></div></div>
+        </article>
+      </div>
+      <p class="empty-state" id="emptyState" hidden>Produk tidak ditemukan. Coba kata kunci atau kategori lain.</p>
+    </section>
+
+    <section class="content-section store-section" id="toko">
+      <div class="section-heading">
+        <h2>Toko Pilihan</h2>
+        <button class="text-link" data-view="toko">Lihat Semua <span>›</span></button>
+      </div>
+      <div class="store-grid">
+        <a class="store-logo logo-one" href="#populer"><span class="store-emblem">❋</span><strong>ANNISA</strong><small>BATIK & CRAFT</small></a>
+        <a class="store-logo logo-two" href="#populer"><span class="store-emblem">۞</span><strong>WAYANG</strong><small>COLLECTION</small></a>
+        <a class="store-logo logo-three" href="#populer"><span class="store-emblem">◉</span><strong>SANGGAR DEDEH</strong><small>NUSANTARA</small></a>
+        <a class="store-logo logo-four" href="#populer"><span class="store-emblem">❀</span><strong>CHIKA</strong><small>BATIK HOUSE</small></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <a class="footer-brand" href="#beranda"><span>✿</span><strong>WastraSewa</strong></a>
+      <p>Merayakan keindahan budaya dan karya terbaik Nusantara.</p>
+      <div class="social-links">
+        <a href="#" aria-label="Facebook">f</a><a href="#" aria-label="Instagram">◎</a><a href="#" aria-label="LinkedIn">in</a><a href="#" aria-label="YouTube">▶</a>
+      </div>
+      <small>© 2026 WastraSewa. Melestarikan budaya Indonesia.</small>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status"></div>
+  <div class="modal-backdrop" id="modalBackdrop" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Tutup">×</button>
+      <span class="modal-flower">✿</span>
+      <h2 id="modalTitle">Selamat Datang!</h2>
+      <p>Fitur pendaftaran akan segera tersedia.</p>
+      <button class="login-button" id="modalOk">Mengerti</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,301 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Batik Nusantara - Semua Produk</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+
+        <a href="#" class="logo">
+            <span>♙</span>
+            <strong>BatikNusantara</strong>
+        </a>
+
+        <nav>
+            <a href="#">Beranda</a>
+            <a href="#" class="active">Product</a>
+            <a href="#">Product</a>
+            <a href="#">Product</a>
+        </nav>
+
+        <div class="search">
+            <input type="text" id="searchInput" placeholder="search...">
+            <button onclick="filterProducts()">⌕</button>
+        </div>
+
+        <button class="notification">♧</button>
+        <button class="register"
+            onclick="
+            window.location.href='auth.html'">
+            Daftar
+        </button>
+
+    </header>
+
+    <div class="top-line"></div>
+
+    <!-- CONTENT -->
+    <div class="content">
+
+        <!-- SIDEBAR FILTER -->
+        <aside class="sidebar">
+
+            <h3>Filter <span>⌄</span></h3>
+
+            <!-- KATEGORI -->
+            <div class="filter-group">
+
+                <h4>Kategori</h4>
+
+                <label>
+                    <input type="checkbox" name="category" value="Baju Tradisional">
+                    ♧ Baju Tradisional
+                </label>
+
+                <label>
+                    <input type="checkbox" name="category" value="Batik">
+                    ✿ Batik
+                </label>
+
+                <label>
+                    <input type="checkbox" name="category" value="Kostum Karnaval">
+                    ♟ Kostum Karnaval
+                </label>
+
+                <label>
+                    <input type="checkbox" name="category" value="Sepatu">
+                    ◢ Sepatu
+                </label>
+
+                <label>
+                    <input type="checkbox" name="category" value="Aksesoris">
+                    ♜ Aksesoris
+                </label>
+
+            </div>
+
+            <!-- HARGA -->
+            <div class="filter-group">
+
+                <h4>Harga</h4>
+
+                <label>
+                    <input type="checkbox" name="price" value="1">
+                    ≤ Rp. 50.000
+                </label>
+
+                <label>
+                    <input type="checkbox" name="price" value="2">
+                    Rp. 50.000 - 100.000
+                </label>
+
+                <label>
+                    <input type="checkbox" name="price" value="3">
+                    Rp. 100.000 - 200.000
+                </label>
+
+                <label>
+                    <input type="checkbox" name="price" value="4">
+                    ≥ Rp. 200.000
+                </label>
+
+            </div>
+
+            <!-- UKURAN -->
+            <div class="filter-group">
+
+                <h4>Ukuran</h4>
+
+                <label><input type="checkbox" name="size" value="S"> S</label>
+                <label><input type="checkbox" name="size" value="M"> M</label>
+                <label><input type="checkbox" name="size" value="L"> L</label>
+                <label><input type="checkbox" name="size" value="XL"> XL</label>
+                <label><input type="checkbox" name="size" value="XXL"> XXL</label>
+
+            </div>
+
+            <!-- LOKASI -->
+            <div class="filter-group">
+
+                <h4>Lokasi</h4>
+
+                <select id="location">
+                    <option value="">Pilih Lokasi</option>
+                    <option value="Banyuwangi">Banyuwangi</option>
+                    <option value="Surabaya">Surabaya</option>
+                    <option value="Yogyakarta">Yogyakarta</option>
+                    <option value="Jakarta">Jakarta</option>
+                    <option value="Bandung">Bandung</option>
+                </select>
+
+                <button class="apply" onclick="filterProducts()">
+                    PILIH
+                </button>
+
+                <button class="reset" onclick="resetFilters()">
+                    Reset Filter
+                </button>
+
+            </div>
+
+        </aside>
+
+        <!-- DAFTAR PRODUK -->
+        <main class="products">
+
+            <div class="heading">
+                <h2>Semua Produk</h2>
+                <p id="productCount">6 produk ditemukan</p>
+            </div>
+
+            <div class="product-grid" id="productGrid">
+
+                <!-- PRODUK 1 -->
+                <div class="product-card"
+                    data-category="Baju Tradisional"
+                    data-price="150000"
+                    data-size="S M L XL"
+                    data-location="Banyuwangi">
+
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=500&q=80" alt="Kebaya Modern">
+                    </div>
+
+                    <div class="product-info">
+                        <h4>Kebaya Modern</h4>
+                        <p>Rp150.000/hari</p>
+                        <span class="stars">★★★★★</span>
+                    </div>
+                </div>
+
+                <!-- PRODUK 2 -->
+                <div class="product-card"
+                    data-category="Batik"
+                    data-price="90000"
+                    data-size="M L XL"
+                    data-location="Yogyakarta">
+
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=500&q=80" alt="Batik Pria">
+                    </div>
+
+                    <div class="product-info">
+                        <h4>Batik Pria</h4>
+                        <p>Rp90.000/hari</p>
+                        <span class="stars">★★★★★</span>
+                    </div>
+                </div>
+
+                <!-- PRODUK 3 -->
+                <div class="product-card"
+                    data-category="Kostum Karnaval"
+                    data-price="250000"
+                    data-size="S M L"
+                    data-location="Surabaya">
+
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=500&q=80" alt="Kostum Dayak">
+                    </div>
+
+                    <div class="product-info">
+                        <h4>Kostum Dayak</h4>
+                        <p>Rp250.000/hari</p>
+                        <span class="stars">★★★★★</span>
+                    </div>
+                </div>
+
+                <!-- PRODUK 4 -->
+                <div class="product-card"
+                    data-category="Sepatu"
+                    data-price="75000"
+                    data-size="S M L XL XXL"
+                    data-location="Bandung">
+
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=500&q=80" alt="Sandal Batik">
+                    </div>
+
+                    <div class="product-info">
+                        <h4>Sandal Batik</h4>
+                        <p>Rp75.000/hari</p>
+                        <span class="stars">★★★★★</span>
+                    </div>
+                </div>
+
+                <!-- PRODUK 5 -->
+                <div class="product-card"
+                     onclick="window.location.href='detail.html'"
+                     style="
+                     cursor:pointer"
+                    data-category="Baju Tradisional"
+                    data-price="180000"
+                    data-size="S M L"
+                    data-location="Jakarta">
+
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=500&q=80" alt="Baju Adat Bali">
+                    </div>
+
+                    <div class="product-info">
+                        <h4>Baju Adat Bali</h4>
+                        <p>Rp180.000/hari</p>
+                        <span class="stars">★★★★★</span>
+                    </div>
+                </div>
+
+                <!-- PRODUK 6 -->
+                <div class="product-card"
+                    data-category="Batik"
+                    data-price="90000"
+                    data-size="M L XL"
+                    data-location="Yogyakarta">
+
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=500&q=80" alt="Dress Batik">
+                    </div>
+
+                    <div class="product-info">
+                        <h4>Dress Batik</h4>
+                        <p>Rp90.000/hari</p>
+                        <span class="stars">★★★★★</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <p id="emptyMessage" hidden>
+                Produk tidak ditemukan.
+            </p>
+
+            <!-- PAGINATION -->
+            <div class="pagination" id="pagination">
+                <button class="page active">1</button>
+                <button class="page">2</button>
+                <button class="page">3</button>
+                <button class="page">4</button>
+                <button class="page">5</button>
+                <button class="page">›</button>
+            </div>
+
+        </main>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

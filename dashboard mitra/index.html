@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NusantaraSewa | Dashboard Mitra</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+ <div class="brand"><img src="gambar/wayang.png" alt="">WastraSewa</div>
+ <nav class="nav"><a class="active" href="#">Beranda</a><a href="#">Produk</a><a href="#">Toko</a><a href="#">Pesanan</a></nav>
+ <div class="top-spacer"></div>
+ <label class="search">⌕ <input placeholder="Cari produk, nama, atau pesanan..."></label>
+ <span class="top-icon" title="Notifikasi">♧</span><span class="top-icon" title="Profil">♙</span>
+ <button class="dash-btn">▣ &nbsp; Dashboard Mitra</button>
+</header>
+<div class="layout">
+ <aside class="sidebar">
+  <div class="profile"><img src="gambar/profile.jpg" alt="Anggrek Collection"><div><strong>Anggrek Collection</strong><span class="pill">Mitra</span><small>Toko Busana Tradisional</small><small><span class="stars">★</span> 4.7 (128 ulasan)</small></div></div>
+  <nav class="side-nav">
+   <a class="selected" href="#"><span class="ico">⌂</span>Dashboard</a>
+   <a href="#"><span class="ico">♧</span>Upload Baju</a>
+   <a href="#"><span class="ico">⬡</span>Kelola Produk</a>
+   <a href="#"><span class="ico">▤</span>Kelola Stok</a>
+   <a href="#"><span class="ico">▣</span>Kelola Pesanan</a>
+   <a href="#"><span class="ico">▥</span>Pendapatan</a>
+   <a href="#"><span class="ico">⚙</span>Pengaturan</a>
+  </nav>
+  <div class="side-note"><img src="gambar/brand-mark.jpg" alt="">Bersama melestarikan<br>budaya Indonesia<hr><b>WastraSewa</b></div>
+ </aside>
+ <main>
+  <section class="hero"><div><h1>Dashboard Mitra</h1><p>Selamat datang, Anggrek Collection</p></div><button class="upload-btn" id="uploadButton">＋ &nbsp; Upload Baju</button></section>
+  <div class="content">
+   <section class="stats">
+    <article class="stat"><div class="stat-icon">♧</div><div><div class="stat-label">Total Produk</div><div class="stat-value">45</div><div class="stat-sub">Produk aktif di toko Anda</div></div><span class="chev">›</span></article>
+    <article class="stat"><div class="stat-icon">▣</div><div><div class="stat-label">Pesanan Aktif</div><div class="stat-value">12</div><div class="stat-sub">Pesanan dalam proses</div></div><span class="chev">›</span></article>
+    <article class="stat"><div class="stat-icon">⚠</div><div><div class="stat-label">Stok Menipis</div><div class="stat-value">4</div><div class="stat-sub">Produk perlu diperbarui</div></div><span class="chev">›</span></article>
+    <article class="stat"><div class="stat-icon">▱</div><div><div class="stat-label">Pendapatan Bulan Ini</div><div class="stat-value">Rp 8.750.000</div><div class="stat-sub"><span class="positive">↑ 12%</span> dari bulan lalu</div></div><span class="chev">›</span></article>
+   </section>
+   <section class="lower">
+    <article class="panel">
+     <div class="panel-head"><div class="panel-title"><span class="bigico">▣</span>Pesanan Terbaru</div><a class="text-link" href="#">Lihat Semua　→</a></div>
+     <div class="table-scroll"><table class="orders">
+      <thead><tr><th>ID Pesanan</th><th>Produk</th><th>Tanggal Sewa</th><th>Status</th><th>Total</th><th></th></tr></thead>
+      <tbody>
+       <tr><td>#NS2509012</td><td><div class="product-cell"><img src="gambar/kostumkarnaval.png"><div><b>Kebaya Encim</b><small>Kebaya + Kain</small></div></div></td><td class="date-cell">01 Sep 2025<small>(3 hari)</small></td><td><span class="status wait">Menunggu</span></td><td>Rp 250.000</td><td class="more">···</td></tr>
+       <tr><td>#NS2509011</td><td><div class="product-cell"><img src="gambar/batikparang.png"><div><b>Batik Parang</b><small>Batik Pria</small></div></div></td><td class="date-cell">31 Agu 2025<small>(2 hari)</small></td><td><span class="status process">Diproses</span></td><td>Rp 180.000</td><td class="more">···</td></tr>
+       <tr><td>#NS2509010</td><td><div class="product-cell"><img src="gambar/kebayakutubaru.png"><div><b>Kebaya Kutubaru</b><small>Kebaya + Kain</small></div></div></td><td class="date-cell">30 Agu 2025<small>(3 hari)</small></td><td><span class="status done">Selesai</span></td><td>Rp 300.000</td><td class="more">···</td></tr>
+       <tr><td>#NS2509009</td><td><div class="product-cell"><img src="gambar/selopmanten.png"><div><b>Selop Manten</b><small>Batik Pria</small></div></div></td><td class="date-cell">28 Agu 2025<small>(2 hari)</small></td><td><span class="status done">Selesai</span></td><td>Rp 180.000</td><td class="more">···</td></tr>
+       <tr><td>#NS2509008</td><td><div class="product-cell"><img src="gambar/kebaya-encim.jpg"><div><b>Kebaya Encim</b><small>Kebaya + Kain</small></div></div></td><td class="date-cell">27 Agu 2025<small>(3 hari)</small></td><td><span class="status process">Diproses</span></td><td>Rp 250.000</td><td class="more">···</td></tr>
+       <tr><td>#NS2509007</td><td><div class="product-cell"><img src="gambar/"><div><b>Kebaya Kutubaru</b><small>Kebaya + Kain</small></div></div></td><td class="date-cell">25 Agu 2025<small>(3 hari)</small></td><td><span class="status done">Selesai</span></td><td>Rp 300.000</td><td class="more">···</td></tr>
+      </tbody>
+     </table></div>
+    </article>
+    <div class="right-col">
+     <article class="panel">
+      <div class="panel-head"><div class="panel-title"><span class="bigico">⬡</span>Stok Perlu Diperbarui</div><a class="text-link" href="#">Lihat Semua　→</a></div>
+      <div class="stock-list">
+       <div class="stock-row"><img src="gambar/batik-stock.jpg"><div class="stock-info"><b>Kebaya Encim</b><small>Stok: 2 / 10</small></div><button class="outline-btn">Update</button></div>
+       <div class="stock-row"><img src="gambar/batik-stock-2.jpg"><div class="stock-info"><b>Batik Parang</b><small>Stok: 3 / 15</small></div><button class="outline-btn">Update</button></div>
+       <div class="stock-row"><img src="gambar/kebaya-stock.jpg"><div class="stock-info"><b>Kebaya Kutubaru</b><small>Stok: 1 / 10</small></div><button class="outline-btn">Update</button></div>
+       <div class="stock-row"><img src="gambar/songket.jpg"><div class="stock-info"><b>Kain Songket</b><small>Stok: 2 / 12</small></div><button class="outline-btn">Update</button></div>
+      </div>
+     </article>
+     <article class="panel chart-panel">
+      <div class="panel-head"><div class="panel-title"><span class="bigico">▥</span>Pendapatan 7 Hari Terakhir</div><a class="text-link" href="#">Lihat Detail　→</a></div>
+      <div class="chart">
+       <div class="bar-wrap"><div class="bar bar-37"></div><span class="bar-label">25 Agu</span></div>
+       <div class="bar-wrap"><div class="bar bar-34"></div><span class="bar-label">26 Agu</span></div>
+       <div class="bar-wrap"><div class="bar bar-44"></div><span class="bar-label">27 Agu</span></div>
+       <div class="bar-wrap"><div class="bar bar-57"></div><span class="bar-label">28 Agu</span></div>
+       <div class="bar-wrap"><div class="bar bar-51"></div><span class="bar-label">29 Agu</span></div>
+       <div class="bar-wrap"><div class="bar bar-70"></div><span class="bar-label">30 Agu</span></div>
+       <div class="bar-wrap"><div class="bar bar-84"></div><span class="bar-label">31 Agu</span></div>
+      </div>
+      <div class="chart-total"><div class="stat-icon">▱</div><div><small>Total Pendapatan</small><b>Rp 8.750.000</b><small>dibanding 7 hari sebelumnya</small></div><span class="growth">↑ 12%</span></div>
+     </article>
+    </div>
+   </section>
+  </div>
+ </main>
+</div>
+ <script src="js/script.js"></script>
+</body>
+</html>

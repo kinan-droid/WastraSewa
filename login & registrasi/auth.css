@@ -1,0 +1,388 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: #1d1d1d;
+    font-family: "DM Sans", sans-serif;
+    color: #33271e;
+}
+
+.auth-container {
+    width: calc(100% - 40px);
+    max-width: 1100px;
+    min-height: 650px;
+    margin: 25px auto;
+    display: grid;
+    grid-template-columns: 42% 58%;
+    background: white;
+    border-radius: 5px;
+    overflow: hidden;
+    box-shadow: 0 5px 25px rgba(0,0,0,.2);
+}
+
+/* BAGIAN KIRI */
+
+.auth-banner {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 35px;
+    color: white;
+
+    background:
+        linear-gradient(
+            rgba(55, 34, 19, .65),
+            rgba(55, 34, 19, .78)
+        ),
+        url("https://images.unsplash.com/photo-1590736969955-71cc94901144?w=1000")
+        center/cover;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #f3d6a5;
+    text-decoration: none;
+}
+
+.brand span {
+    font-size: 30px;
+}
+
+.brand strong {
+    font-family: "Playfair Display", serif;
+    font-size: 17px;
+}
+
+.banner-content {
+    margin-bottom: 30px;
+}
+
+.subtitle {
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #e5bd86;
+    margin-bottom: 15px;
+}
+
+.banner-content h1 {
+    font-family: "Playfair Display", serif;
+    font-size: 34px;
+    line-height: 1.4;
+    margin-bottom: 18px;
+}
+
+.banner-content > p:last-child {
+    max-width: 310px;
+    font-size: 12px;
+    line-height: 1.9;
+    color: #eee3d5;
+}
+
+.banner-footer {
+    font-size: 10px;
+    color: #d8c5ae;
+}
+
+/* BAGIAN KANAN */
+
+.auth-content {
+    padding: 25px 45px;
+    display: flex;
+    flex-direction: column;
+}
+
+.back-home {
+    text-decoration: none;
+    color: #8c6141;
+    font-size: 11px;
+}
+
+.auth-box {
+    width: 100%;
+    max-width: 390px;
+    margin: auto;
+}
+
+/* TAB */
+
+.auth-tabs {
+    display: flex;
+    border-bottom: 1px solid #e6ddd4;
+    margin-bottom: 30px;
+}
+
+.tab {
+    flex: 1;
+    border: none;
+    background: none;
+    padding: 13px;
+    font-family: inherit;
+    font-size: 13px;
+    color: #999;
+    cursor: pointer;
+}
+
+.tab.active {
+    color: #8c6141;
+    font-weight: 700;
+    border-bottom: 3px solid #956746;
+}
+
+/* FORM */
+
+.form-heading {
+    margin-bottom: 25px;
+}
+
+.form-heading h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+.form-heading p {
+    font-size: 11px;
+    color: #888;
+}
+
+.form-group {
+    margin-bottom: 17px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 11px;
+    font-weight: 600;
+    margin-bottom: 7px;
+}
+
+.form-group input {
+    width: 100%;
+    height: 42px;
+    padding: 0 12px;
+    border: 1px solid #ded6ce;
+    border-radius: 4px;
+    outline: none;
+    font-family: inherit;
+    font-size: 11px;
+    background: #fff;
+}
+
+.form-group input:focus {
+    border-color: #956746;
+    box-shadow: 0 0 0 2px rgba(149,103,70,.1);
+}
+
+.form-group input::placeholder {
+    color: #aaa;
+}
+
+/* PASSWORD */
+
+.password-field {
+    display: flex;
+    border: 1px solid #ded6ce;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.password-field input {
+    border: none;
+    flex: 1;
+    min-width: 0;
+}
+
+.password-field:focus-within {
+    border-color: #956746;
+}
+
+.password-field button {
+    border: none;
+    background: white;
+    color: #956746;
+    padding: 0 12px;
+    font-size: 10px;
+    cursor: pointer;
+}
+
+/* OPTIONS */
+
+.form-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 5px 0 20px;
+    font-size: 10px;
+}
+
+.remember {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.form-options a,
+.switch-text a {
+    color: #956746;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.terms {
+    display: flex;
+    align-items: flex-start;
+    gap: 7px;
+    font-size: 10px;
+    color: #666;
+    margin: 5px 0 18px;
+}
+
+.terms input {
+    accent-color: #956746;
+}
+
+/* BUTTON */
+
+.submit-btn {
+    width: 100%;
+    height: 43px;
+    background: #956746;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.submit-btn:hover {
+    background: #71492f;
+}
+
+/* PEMISAH */
+
+.separator {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 22px 0;
+    color: #aaa;
+    font-size: 10px;
+}
+
+.separator::before,
+.separator::after {
+    content: "";
+    height: 1px;
+    background: #e5ded7;
+    flex: 1;
+}
+
+.switch-text {
+    text-align: center;
+    font-size: 11px;
+    color: #777;
+}
+
+.hidden {
+    display: none;
+}
+
+.copyright {
+    text-align: center;
+    font-size: 9px;
+    color: #aaa;
+    margin-top: 15px;
+}
+
+/* TOAST */
+
+.toast {
+    position: fixed;
+    bottom: 25px;
+    left: 50%;
+    transform: translate(-50%, 15px);
+    opacity: 0;
+    background: #4b2f1d;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 5px;
+    font-size: 11px;
+    transition: .2s;
+    pointer-events: none;
+    z-index: 10;
+}
+
+.toast.show {
+    opacity: 1;
+    transform: translate(-50%, 0);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+
+    .auth-container {
+        width: calc(100% - 20px);
+        min-height: auto;
+        margin: 10px auto;
+        grid-template-columns: 1fr;
+    }
+
+    .auth-banner {
+        min-height: 200px;
+        padding: 20px;
+    }
+
+    .brand span {
+        font-size: 23px;
+    }
+
+    .brand strong {
+        font-size: 14px;
+    }
+
+    .banner-content {
+        margin: 35px 0 10px;
+    }
+
+    .banner-content h1 {
+        font-size: 24px;
+    }
+
+    .banner-content > p:last-child {
+        font-size: 10px;
+    }
+
+    .banner-footer {
+        display: none;
+    }
+
+    .auth-content {
+        padding: 22px 20px;
+        min-height: 540px;
+    }
+
+    .auth-box {
+        max-width: 100%;
+        margin: 25px auto;
+    }
+
+    .form-heading h2 {
+        font-size: 22px;
+    }
+
+    .copyright {
+        margin-bottom: 10px;
+    }
+}

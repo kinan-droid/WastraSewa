@@ -1,0 +1,224 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detail Produk - Batik Nusantara</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="detail.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+
+        <a href="index.html" class="logo">
+            <span>♙</span>
+            <strong>BatikNusantara</strong>
+        </a>
+
+        <nav>
+            <a href="index.html">Beranda</a>
+            <a href="index.html">Product</a>
+            <a href="index.html">Product</a>
+            <a href="index.html">Product</a>
+        </nav>
+
+        <div class="search">
+            <input type="text" placeholder="search...">
+            <button>⌕</button>
+        </div>
+
+        <button class="notification">♧</button>
+        <button class="register"
+            onclick="
+            window.location.href='auth.html'">
+            Daftar
+        </button>
+
+    </header>
+
+    <div class="top-line"></div>
+
+    <!-- DETAIL PRODUK -->
+    <main class="detail-container">
+
+        <section class="product-detail">
+
+            <!-- GALERI FOTO -->
+            <div class="gallery">
+
+                <div class="thumbnail-list">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=300"
+                        class="thumbnail active"
+                        onclick="changeImage(this)"
+                        alt="Foto produk 1">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=300"
+                        class="thumbnail"
+                        onclick="changeImage(this)"
+                        alt="Foto produk 2">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=300"
+                        class="thumbnail"
+                        onclick="changeImage(this)"
+                        alt="Foto produk 3">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1598033129183-c4f50c736f10?w=300"
+                        class="thumbnail"
+                        onclick="changeImage(this)"
+                        alt="Foto produk 4">
+
+                </div>
+
+                <div class="main-image">
+                    <img
+                        id="mainProductImage"
+                        src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=700"
+                        alt="Busana Pengantin Adat Banyuwangi">
+                </div>
+
+            </div>
+
+            <!-- INFORMASI PRODUK -->
+            <div class="product-information">
+
+                <div class="product-title">
+                    <h1>Busana Pengantin Adat Banyuwangi</h1>
+                    <button class="favorite" id="favoriteBtn">♡</button>
+                </div>
+
+                <h3>Annisa Wedding Banyuwangi</h3>
+
+                <div class="rating">
+                    <span>★★★★★</span>
+                    <small>(5.0)</small>
+                </div>
+
+                <h2 class="price">
+                    Rp1.200.000–Rp2.500.000/hari
+                </h2>
+
+                <!-- UKURAN -->
+                <div class="size-section">
+
+                    <h4>Ukuran Tersedia</h4>
+
+                    <div class="size-options">
+                        <button class="size">S</button>
+                        <button class="size">M</button>
+                        <button class="size">L</button>
+                        <button class="size">XL</button>
+                        <button class="size">XXL</button>
+                    </div>
+
+                </div>
+
+                <div class="stock">
+                    <span>Stok Tersedia</span>
+                </div>
+
+                <!-- TANGGAL SEWA -->
+                <div class="date-section">
+
+                    <div class="date-input">
+                        <label for="startDate">Tanggal Sewa</label>
+                        <input type="date" id="startDate">
+                    </div>
+
+                    <div class="date-input">
+                        <label for="endDate">Tanggal Kembali</label>
+                        <input type="date" id="endDate">
+                    </div>
+
+                </div>
+
+                <small class="date-note">Durasi Sewa</small>
+
+                <!-- JUMLAH -->
+                <div class="quantity-section">
+
+                    <label>Jumlah</label>
+
+                    <div class="quantity-control">
+                        <button onclick="changeQuantity(-1)">−</button>
+                        <span id="quantity">1</span>
+                        <button onclick="changeQuantity(1)">+</button>
+                    </div>
+
+                </div>
+
+                <!-- TOMBOL -->
+                <div class="action-buttons">
+
+                    <button class="buy-button" onclick="buyNow()">
+                        Sewa Sekarang
+                    </button>
+
+                    <button class="cart-button" onclick="addToCart()">
+                        Tambah ke Keranjang
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- DESKRIPSI -->
+        <section class="description">
+
+            <h3>Deskripsi</h3>
+
+            <p>
+                Layanan sewa pakaian tradisional lengkap dengan aksesoris
+                dan riasan untuk berbagai acara adat, pernikahan, atau festival.
+            </p>
+
+        </section>
+
+        <!-- INFORMASI TOKO -->
+        <section class="store-section">
+
+            <h3>Informasi Toko</h3>
+
+            <div class="store-card">
+
+                <div class="store-logo">
+                    <span>♙</span>
+                </div>
+
+                <div class="store-info">
+                    <h4>Annisa Wedding Banyuwangi</h4>
+                    <p>★ 5.0 | Terpercaya</p>
+                </div>
+
+                <button class="store-button" onclick="visitStore()">
+                    Lihat Toko
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="detail.js"></script>
+
+</body>
+</html>
